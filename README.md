@@ -2,7 +2,7 @@
 ---
 ## 其他修改[themes/WebStack-Hugo/layouts/partials](https://github.com/sunshine504/vercel/tree/main/themes/WebStack-Hugo/layouts/partials)
 ## /favicon.ico位置[docs/assets/images/logos](https://github.com/sunshine504/vercel/tree/main/docs/assets/images/logos)       
-## altare部署/favicon.ico位置[static/assets/images/logos](https://github.com/sunshine504/webstack/tree/main/themes/WebStack-Hugo/static/assets/images/logos)
+## Altare部署/favicon.ico位置[static/assets/images/logos](https://github.com/sunshine504/webstack/tree/main/themes/WebStack-Hugo/static/assets/images/logos)
 ## 这是 Hugo 版 WebStack 主题
 
 本项目是基于**纯静态**的网址导航网站 [webstack.cc](https://github.com/WebStackPage/WebStackPage.github.io) 制作的 [Hugo](https://gohugo.io/) 主题，其中部分代码参考了以下几个开源项目：<br/><br/>
