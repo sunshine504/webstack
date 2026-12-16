@@ -99,6 +99,10 @@
           logo: Makerworld.ico
           url: https://makerworld.com.cn/zh
           description: Makerworl中国站
+        - title: 谷歌邮箱
+          logo: gmail.ico
+          url: https://mail.google.com/mail/u/0/#inbox
+          description: 谷歌邮箱
         - title: Vercel
           logo: vercel.ico
           url: https://vercel.com/
