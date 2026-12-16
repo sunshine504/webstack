@@ -103,10 +103,6 @@
           logo: gmail.ico
           url: https://mail.google.com/mail/u/0/#inbox
           description: 谷歌邮箱
-        - title: Vercel
-          logo: vercel.ico
-          url: https://vercel.com/
-          description: 轻松地构建、部署和扩展 Web 应用程序
         - title: 嘉立创EDA
           logo: 嘉立创.png
           url: https://u.lceda.cn/account/user/projects/all
@@ -115,6 +111,14 @@
           logo: OSHWhub.ico
           url: https://oshwhub.com/
           description: 立创开源平台
+        - title: Vercel
+          logo: vercel.ico
+          url: https://vercel.com/
+          description: 轻松地构建、部署和扩展 Web 应用程序
+        - title: Altare
+          logo: Altare.svg
+          url: https://console.altare.gg/
+          description: 可免费部署Docker
 
     - term: 游戏模组
       links:
